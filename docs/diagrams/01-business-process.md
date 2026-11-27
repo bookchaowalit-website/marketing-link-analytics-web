@@ -10,7 +10,7 @@ Last reviewed: 2026-11-28 · commit `fe61791`
 flowchart LR
   V["Visitor opens the site"] --> WIN["pick window 24h, 7d or 30d"]
   WIN --> REP["lib/report.ts builds report from hard-coded sample numbers"]
-  REP --> TILES["stat tiles and 12-point chart"]
+  REP --> TILES["stat tiles and chart of 12 (24h), 7 (7d, default) or 10 (30d) bars"]
   REP --> ROWS["link rows split by largest remainder, sum equals total"]
   ROWS --> SEL["select a link: show its destination"]
   TILES --> TBL["Show table: text version of chart"]
@@ -33,7 +33,7 @@ flowchart LR
   V["Visitor opens the site"] --> IMP["Optional import of a real click CSV, client-side"]
   IMP --> WIN["pick window 24h, 7d or 30d"]
   WIN --> REP["lib/report.ts builds report from imported or sample numbers"]
-  REP --> TILES["stat tiles and 12-point chart"]
+  REP --> TILES["stat tiles and chart of 12 (24h), 7 (7d, default) or 10 (30d) bars"]
   REP --> ROWS["link rows"]
   REP --> CSV["Download CSV"]
 ```
